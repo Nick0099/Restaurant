@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django local database
+db.sqlite3
+
+# Pycache and compiled files
+*.pyc
+__pycache__/
+
+# Environment variables / secrets
+.env
